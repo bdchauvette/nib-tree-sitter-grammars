@@ -421,7 +421,7 @@
       "repo": "https://github.com/tree-sitter-grammars/tree-sitter-ron",
       "ref": "v0.2.0",
       "rev": "439aa96dedad83457098cf9592702024adcfa458",
-      "license": "MIT"
+      "license": "MIT OR Apache-2.0"
     },
     {
       "name": "ruby",

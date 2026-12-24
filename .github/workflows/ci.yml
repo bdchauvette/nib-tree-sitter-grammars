@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   lint-and-verify:
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v4
 
@@ -28,6 +28,8 @@ jobs:
         run: |
           sh Scripts/build.sh --clean
           sh Scripts/verify.sh
+          test -s .build/THIRD_PARTY_NOTICES.txt
+          test -s .build/NibTreeSitterGrammars.xcframework/THIRD_PARTY_NOTICES.txt
 
       - name: Build and verify all grammars (AddressSanitizer)
         run: |

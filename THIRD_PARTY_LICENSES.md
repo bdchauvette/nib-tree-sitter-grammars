@@ -2,7 +2,10 @@
 
 Build scripts and packaging metadata in this repository are licensed under [0BSD](LICENSE).
 The pre-compiled `NibTreeSitterGrammars.xcframework` binary bundles parser and scanner code
-from the following upstream Tree-sitter grammar repositories:
+from the following upstream Tree-sitter grammar repositories. Full upstream copyright
+notices, license texts, and `NOTICE` files are collected into `THIRD_PARTY_NOTICES.txt`
+inside each `NibTreeSitterGrammars.xcframework` release archive and attached to each
+GitHub Release.
 
 | Grammar(s) | Upstream Repository | Ref | Commit | License |
 | :--- | :--- | :--- | :--- | :--- |
@@ -37,7 +40,7 @@ from the following upstream Tree-sitter grammar repositories:
 | `properties` | <https://github.com/tree-sitter-grammars/tree-sitter-properties> | `v0.3.0` | `579b62f5ad8d` | MIT |
 | `query` | <https://github.com/tree-sitter-grammars/tree-sitter-query> | `v0.8.0` | `a225e21d8120` | Apache-2.0 |
 | `requirements` | <https://github.com/tree-sitter-grammars/tree-sitter-requirements> | `v0.6.1` | `2c3bb291f497` | MIT |
-| `ron` | <https://github.com/tree-sitter-grammars/tree-sitter-ron> | `v0.2.0` | `439aa96dedad` | MIT |
+| `ron` | <https://github.com/tree-sitter-grammars/tree-sitter-ron> | `v0.2.0` | `439aa96dedad` | MIT OR Apache-2.0 |
 | `scss` | <https://github.com/tree-sitter-grammars/tree-sitter-scss> | `v1.0.0` | `eb69c8f55ecc` | MIT |
 | `ssh_config` | <https://github.com/tree-sitter-grammars/tree-sitter-ssh-config> | `v0.5.0` | `b7db80ee4c8a` | MIT |
 | `starlark` | <https://github.com/tree-sitter-grammars/tree-sitter-starlark> | `v1.3.0` | `a453dbf3ba43` | MIT |

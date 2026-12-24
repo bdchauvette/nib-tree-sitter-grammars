@@ -13,6 +13,7 @@ STAGE_DIR="$BUILD_DIR/stage"
 HEADER_DIR="$STAGE_DIR/Headers"
 LIB_PATH="$STAGE_DIR/libNibTreeSitterGrammars.a"
 XCFRAMEWORK_PATH="$BUILD_DIR/NibTreeSitterGrammars.xcframework"
+NOTICES_PATH="$BUILD_DIR/THIRD_PARTY_NOTICES.txt"
 ZIP_PATH="$BUILD_DIR/NibTreeSitterGrammars.xcframework.zip"
 CHECKSUM_PATH="$BUILD_DIR/NibTreeSitterGrammars.xcframework.zip.sha256"
 
@@ -46,11 +47,17 @@ for arg in "$@"; do
   esac
 done
 
+if ! xcodebuild -version >/dev/null 2>&1; then
+  echo "Error: full Xcode (xcodebuild) is required to build NibTreeSitterGrammars.xcframework." >&2
+  echo "Install Xcode and select it with: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer" >&2
+  exit 1
+fi
+
 if [ "$CLEAN" -eq 1 ]; then
   rm -rf "$BUILD_DIR"
 fi
 
-rm -rf "$OBJ_DIR" "$STAGE_DIR" "$XCFRAMEWORK_PATH" "$ZIP_PATH" "$CHECKSUM_PATH"
+rm -rf "$OBJ_DIR" "$STAGE_DIR" "$XCFRAMEWORK_PATH" "$NOTICES_PATH" "$ZIP_PATH" "$CHECKSUM_PATH"
 mkdir -p "$SRC_CACHE" "$OBJ_DIR" "$HEADER_DIR"
 
 SDK_PATH="$(xcrun --sdk macosx --show-sdk-path)"
@@ -205,43 +212,18 @@ echo "Archiving $COUNT grammars into $LIB_PATH..."
 "$AR" -static -no_warning_for_no_symbols -o "$LIB_PATH" $MERGED_OBJECTS
 
 echo "Creating XCFramework..."
-SLICE_DIR="$XCFRAMEWORK_PATH/macos-arm64"
-mkdir -p "$SLICE_DIR"
-cp "$LIB_PATH" "$SLICE_DIR/libNibTreeSitterGrammars.a"
-cp -R "$HEADER_DIR" "$SLICE_DIR/Headers"
+xcodebuild -create-xcframework \
+  -library "$LIB_PATH" \
+  -headers "$HEADER_DIR" \
+  -output "$XCFRAMEWORK_PATH"
 
-cat >"$XCFRAMEWORK_PATH/Info.plist" <<'PLIST'
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-	<key>AvailableLibraries</key>
-	<array>
-		<dict>
-			<key>BinaryPath</key>
-			<string>libNibTreeSitterGrammars.a</string>
-			<key>HeadersPath</key>
-			<string>Headers</string>
-			<key>LibraryIdentifier</key>
-			<string>macos-arm64</string>
-			<key>LibraryPath</key>
-			<string>libNibTreeSitterGrammars.a</string>
-			<key>SupportedArchitectures</key>
-			<array>
-				<string>arm64</string>
-			</array>
-			<key>SupportedPlatform</key>
-			<string>macos</string>
-		</dict>
-	</array>
-	<key>CFBundlePackageType</key>
-	<string>XFWK</string>
-	<key>XCFrameworkFormatVersion</key>
-	<string>1.0</string>
-</dict>
-</plist>
-PLIST
-plutil -lint -s "$XCFRAMEWORK_PATH/Info.plist"
+echo "Collecting third-party license and NOTICE texts..."
+if [ -n "$FILTER" ]; then
+  sh "$ROOT_DIR/Scripts/collect-notices.sh" "--filter=$FILTER" "$NOTICES_PATH"
+else
+  sh "$ROOT_DIR/Scripts/collect-notices.sh" "$NOTICES_PATH"
+fi
+cp "$NOTICES_PATH" "$XCFRAMEWORK_PATH/THIRD_PARTY_NOTICES.txt"
 
 echo "Packaging $ZIP_PATH..."
 (cd "$BUILD_DIR" && zip -q -r -y "$(basename "$ZIP_PATH")" "$(basename "$XCFRAMEWORK_PATH")")
@@ -251,4 +233,5 @@ printf '%s\n' "$CHECKSUM" >"$CHECKSUM_PATH"
 
 echo "Built $COUNT grammars successfully."
 echo "Archive:  $ZIP_PATH"
+echo "Notices:  $NOTICES_PATH"
 echo "Checksum: $CHECKSUM"

@@ -34,12 +34,14 @@ let lang = Language(language: tree_sitter_swift())
 
 ## Building & Verifying Locally
 
+Requires macOS 26+ with Xcode (`xcodebuild -create-xcframework`).
+
 ```sh
-# Build the full XCFramework + zip and print its SwiftPM checksum
+# Build the full XCFramework + zip (with bundled THIRD_PARTY_NOTICES.txt) and print its checksum
 sh Scripts/build.sh
 
 # Build a subset for fast local testing
-sh Scripts/build.sh --filter swift,fish,sql
+sh Scripts/build.sh --filter=swift,fish,sql
 
 # Compile and run the C symbol & ABI smoke test (optionally with AddressSanitizer)
 sh Scripts/verify.sh
@@ -52,13 +54,21 @@ sh Scripts/generate-licenses.sh
 ## Adding or Updating a Grammar
 
 1. Add or update an entry in `grammars.json` (pinning an exact commit SHA in `rev`).
-2. Run `sh Scripts/build.sh --filter <name> && sh Scripts/verify.sh --filter <name>`.
+2. Run `sh Scripts/build.sh --filter=<name> && sh Scripts/verify.sh --filter=<name>`.
 3. Run `sh Scripts/generate-licenses.sh` to update `THIRD_PARTY_LICENSES.md`.
 4. Trigger the **Release** workflow in GitHub Actions (or run `sh Scripts/release.sh <version>`) to
    build the release archive, publish the GitHub Release asset, and update `Package.swift` with the
    computed checksum.
 
+## Acknowledgments
+
+Inspired by [CodeEditLanguages](https://github.com/CodeEditApp/CodeEditLanguages), which pioneered
+pre-compiling Tree-sitter grammars into a single SwiftPM binary `XCFramework` for macOS editors.
+
 ## License
 
 Build scripts and packaging metadata are licensed under [0BSD](LICENSE). Bundled grammar sources
-are subject to their respective upstream licenses listed in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+are subject to their respective upstream licenses listed in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md);
+full upstream copyright notices, license texts, and `NOTICE` files are bundled as
+`THIRD_PARTY_NOTICES.txt` inside each release `NibTreeSitterGrammars.xcframework` archive and
+attached to each GitHub Release.
