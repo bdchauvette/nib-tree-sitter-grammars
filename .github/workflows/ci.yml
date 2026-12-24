@@ -12,7 +12,23 @@ jobs:
   lint-and-verify:
     runs-on: macos-26
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Cache aqua tools
+        uses: actions/cache@v6.1.0
+        with:
+          path: ~/.local/share/aquaproj-aqua
+          key: ${{ runner.os }}-${{ runner.arch }}-aqua-v2.66.6-${{ hashFiles('aqua.yaml') }}
+          restore-keys: |
+            ${{ runner.os }}-${{ runner.arch }}-aqua-v2.66.6-
+
+      - name: Install aqua tools
+        uses: aquaproj/aqua-installer@v4.2.1
+        with:
+          aqua_version: v2.66.6
+          aqua_opts: ""
 
       - name: Check POSIX shell scripts
         run: |
