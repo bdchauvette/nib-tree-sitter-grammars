@@ -19,7 +19,7 @@ let package = Package(
         .binaryTarget(
             name: "NibTreeSitterGrammars",
             url: "https://github.com/bdchauvette/nib-tree-sitter-grammars/releases/download/v2026.12.0/NibTreeSitterGrammars.xcframework.zip",
-            checksum: "0000000000000000000000000000000000000000000000000000000000000000"
+            checksum: "78f55e25e120370d934a511d107a68264a6b2979597ee4dde8b2bc090dab76e9"
         ),
     ]
 )
