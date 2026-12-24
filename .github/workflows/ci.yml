@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-verify:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check POSIX shell scripts
+        run: |
+          for s in Scripts/*.sh; do sh -n "$s"; done
+          shellcheck -s sh Scripts/*.sh
+
+      - name: Verify THIRD_PARTY_LICENSES.md is up to date
+        run: |
+          sh Scripts/generate-licenses.sh
+          git diff --exit-code THIRD_PARTY_LICENSES.md
+
+      - name: Build and verify all grammars (Release)
+        run: |
+          sh Scripts/build.sh --clean
+          sh Scripts/verify.sh
+
+      - name: Build and verify all grammars (AddressSanitizer)
+        run: |
+          sh Scripts/build.sh --clean --sanitize=address
+          sh Scripts/verify.sh --sanitize=address

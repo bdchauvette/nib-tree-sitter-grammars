@@ -1,0 +1,605 @@
+{
+  "macos_min_version": "26.0",
+  "min_abi_version": 13,
+  "max_abi_version": 15,
+  "grammars": [
+    {
+      "name": "bash",
+      "symbol": "tree_sitter_bash",
+      "repo": "https://github.com/tree-sitter/tree-sitter-bash",
+      "ref": "v0.25.1",
+      "rev": "a06c2e4415e9bc0346c6b86d401879ffb44058f7",
+      "license": "MIT"
+    },
+    {
+      "name": "bicep",
+      "symbol": "tree_sitter_bicep",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-bicep",
+      "ref": "v1.1.0",
+      "rev": "bff59884307c0ab009bd5e81afd9324b46a6c0f9",
+      "license": "MIT"
+    },
+    {
+      "name": "c",
+      "symbol": "tree_sitter_c",
+      "repo": "https://github.com/tree-sitter/tree-sitter-c",
+      "ref": "v0.24.2",
+      "rev": "b780e47fc780ddc8da13afa35a3f4ed5c157823d",
+      "license": "MIT"
+    },
+    {
+      "name": "c_sharp",
+      "symbol": "tree_sitter_c_sharp",
+      "repo": "https://github.com/tree-sitter/tree-sitter-c-sharp",
+      "ref": "v0.25.0",
+      "rev": "3db5b2b504ca9d7d2122d7b6867427960285e30b",
+      "license": "MIT"
+    },
+    {
+      "name": "capnp",
+      "symbol": "tree_sitter_capnp",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-capnp",
+      "ref": "v1.5.0",
+      "rev": "78f71c2875d123e18b9d634ce0d22766029216a4",
+      "license": "MIT"
+    },
+    {
+      "name": "commonlisp",
+      "symbol": "tree_sitter_commonlisp",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-commonlisp",
+      "ref": "v0.4.1",
+      "rev": "9db594efb43574c5fe4a1f880568b1f0d0ee6057",
+      "license": "MIT"
+    },
+    {
+      "name": "cpp",
+      "symbol": "tree_sitter_cpp",
+      "repo": "https://github.com/tree-sitter/tree-sitter-cpp",
+      "ref": "v0.23.4",
+      "rev": "f41e1a044c8a84ea9fa8577fdd2eab92ec96de02",
+      "license": "MIT"
+    },
+    {
+      "name": "css",
+      "symbol": "tree_sitter_css",
+      "repo": "https://github.com/tree-sitter/tree-sitter-css",
+      "ref": "v0.23.2",
+      "rev": "c0d581e32d183a536731ed6c3a72758b27e20411",
+      "license": "MIT"
+    },
+    {
+      "name": "csv",
+      "symbol": "tree_sitter_csv",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-csv",
+      "ref": "v1.2.0",
+      "rev": "cda48a5e890b30619da5bc3ff55be1b1d3d08c8d",
+      "subdir": "csv",
+      "license": "MIT"
+    },
+    {
+      "name": "cuda",
+      "symbol": "tree_sitter_cuda",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-cuda",
+      "ref": "v0.21.0",
+      "rev": "014628ae8d2df391b88ddb9fa0260fd97f770829",
+      "license": "MIT"
+    },
+    {
+      "name": "diff",
+      "symbol": "tree_sitter_diff",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-diff",
+      "ref": "v0.2.0",
+      "rev": "ada384ac7bfc1307f32de474620120add29998fb",
+      "license": "MIT"
+    },
+    {
+      "name": "dockerfile",
+      "symbol": "tree_sitter_dockerfile",
+      "repo": "https://github.com/camdencheek/tree-sitter-dockerfile",
+      "ref": "v0.2.0",
+      "rev": "868e44ce378deb68aac902a9db68ff82d2299dd0",
+      "license": "MIT"
+    },
+    {
+      "name": "dtd",
+      "symbol": "tree_sitter_dtd",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-xml",
+      "ref": "v0.7.0",
+      "rev": "4b64dd3a03ec002258d6268d712fd93716d6ab57",
+      "subdir": "dtd",
+      "license": "MIT"
+    },
+    {
+      "name": "elixir",
+      "symbol": "tree_sitter_elixir",
+      "repo": "https://github.com/elixir-lang/tree-sitter-elixir",
+      "ref": "v0.3.5",
+      "rev": "e2d9e6e0e76b0c436fa48a0b8c32a031d0cbdf49",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "fish",
+      "symbol": "tree_sitter_fish",
+      "repo": "https://github.com/ram02z/tree-sitter-fish",
+      "ref": "3.7.0",
+      "rev": "fa2143f5d66a9eb6c007ba9173525ea7aaafe788",
+      "license": "Unlicense"
+    },
+    {
+      "name": "gitattributes",
+      "symbol": "tree_sitter_gitattributes",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-gitattributes",
+      "ref": "8aa2846322d8d4f0711156418a51edcb149ff66a",
+      "rev": "8aa2846322d8d4f0711156418a51edcb149ff66a",
+      "license": "MIT"
+    },
+    {
+      "name": "gleam",
+      "symbol": "tree_sitter_gleam",
+      "repo": "https://github.com/gleam-lang/tree-sitter-gleam",
+      "ref": "v1.1.0",
+      "rev": "dae1551a9911b24f41d876c23f2ab05ece0a9d4c",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "glsl",
+      "symbol": "tree_sitter_glsl",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-glsl",
+      "ref": "v0.2.0",
+      "rev": "e47b8b62b59d0e3529f1c31b03e025d6bd475044",
+      "license": "MIT"
+    },
+    {
+      "name": "go",
+      "symbol": "tree_sitter_go",
+      "repo": "https://github.com/tree-sitter/tree-sitter-go",
+      "ref": "v0.25.0",
+      "rev": "1547678a9da59885853f5f5cc8a99cc203fa2e2c",
+      "license": "MIT"
+    },
+    {
+      "name": "haskell",
+      "symbol": "tree_sitter_haskell",
+      "repo": "https://github.com/tree-sitter/tree-sitter-haskell",
+      "ref": "v0.24.1",
+      "rev": "97288e585b0bd44199720280d067fa35bacd81ff",
+      "license": "MIT"
+    },
+    {
+      "name": "hcl",
+      "symbol": "tree_sitter_hcl",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-hcl",
+      "ref": "v1.2.0",
+      "rev": "fad991865fee927dd1de5e172fb3f08ac674d914",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "hlsl",
+      "symbol": "tree_sitter_hlsl",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-hlsl",
+      "ref": "v0.2.0",
+      "rev": "bab9111922d53d43668fabb61869bec51bbcb915",
+      "license": "MIT"
+    },
+    {
+      "name": "html",
+      "symbol": "tree_sitter_html",
+      "repo": "https://github.com/tree-sitter/tree-sitter-html",
+      "ref": "v0.23.2",
+      "rev": "5a5ca8551a179998360b4a4ca2c0f366a35acc03",
+      "license": "MIT"
+    },
+    {
+      "name": "ini",
+      "symbol": "tree_sitter_ini",
+      "repo": "https://github.com/justinmk/tree-sitter-ini",
+      "ref": "v1.4.0",
+      "rev": "f0285fe577ad298ad79f8633e643ad60646e3027",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "java",
+      "symbol": "tree_sitter_java",
+      "repo": "https://github.com/tree-sitter/tree-sitter-java",
+      "ref": "v0.23.5",
+      "rev": "94703d5a6bed02b98e438d7cad1136c01a60ba2c",
+      "license": "MIT"
+    },
+    {
+      "name": "javascript",
+      "symbol": "tree_sitter_javascript",
+      "repo": "https://github.com/tree-sitter/tree-sitter-javascript",
+      "ref": "v0.23.1",
+      "rev": "3a837b6f3658ca3618f2022f8707e29739c91364",
+      "license": "MIT"
+    },
+    {
+      "name": "json",
+      "symbol": "tree_sitter_json",
+      "repo": "https://github.com/tree-sitter/tree-sitter-json",
+      "ref": "v0.24.8",
+      "rev": "ee35a6ebefcef0c5c416c0d1ccec7370cfca5a24",
+      "license": "MIT"
+    },
+    {
+      "name": "julia",
+      "symbol": "tree_sitter_julia",
+      "repo": "https://github.com/tree-sitter/tree-sitter-julia",
+      "ref": "v0.23.1",
+      "rev": "a8e1262997d5a45520a06cbe1b86c0737d507054",
+      "license": "MIT"
+    },
+    {
+      "name": "kdl",
+      "symbol": "tree_sitter_kdl",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-kdl",
+      "ref": "v1.1.0",
+      "rev": "3ca569b9f9af43593c24f9e7a21f02f43a13bb88",
+      "license": "MIT"
+    },
+    {
+      "name": "kotlin",
+      "symbol": "tree_sitter_kotlin",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-kotlin",
+      "ref": "v1.1.0",
+      "rev": "77dd60ea0a9003ce062c9728a513ffe1aaff8c82",
+      "license": "MIT"
+    },
+    {
+      "name": "lua",
+      "symbol": "tree_sitter_lua",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-lua",
+      "ref": "v0.3.0",
+      "rev": "534c461d2b75b0887ec968ef9635f4460b0878b7",
+      "license": "MIT"
+    },
+    {
+      "name": "make",
+      "symbol": "tree_sitter_make",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-make",
+      "ref": "v1.1.1",
+      "rev": "5e9e8f8ff3387b0edcaa90f46ddf3629f4cfeb1d",
+      "license": "MIT"
+    },
+    {
+      "name": "markdown",
+      "symbol": "tree_sitter_markdown",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-markdown",
+      "ref": "v0.5.4",
+      "rev": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
+      "subdir": "tree-sitter-markdown",
+      "license": "MIT"
+    },
+    {
+      "name": "markdown_inline",
+      "symbol": "tree_sitter_markdown_inline",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-markdown",
+      "ref": "v0.5.4",
+      "rev": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
+      "subdir": "tree-sitter-markdown-inline",
+      "license": "MIT"
+    },
+    {
+      "name": "meson",
+      "symbol": "tree_sitter_meson",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-meson",
+      "ref": "v1.3.0",
+      "rev": "12edaf0dfef0a43bc74336a4432b2db1c65788d6",
+      "license": "MIT"
+    },
+    {
+      "name": "objc",
+      "symbol": "tree_sitter_objc",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-objc",
+      "ref": "v3.0.2",
+      "rev": "18802acf31d0b5c1c1d50bdbc9eb0e1636cab9ed",
+      "license": "MIT"
+    },
+    {
+      "name": "ocaml",
+      "symbol": "tree_sitter_ocaml",
+      "repo": "https://github.com/tree-sitter/tree-sitter-ocaml",
+      "ref": "v0.26.0",
+      "rev": "e3c9cf368f68bffd2f81188229aefa7b434eda65",
+      "subdir": "grammars/ocaml",
+      "include_dirs": [
+        "common"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "ocaml_interface",
+      "symbol": "tree_sitter_ocaml_interface",
+      "repo": "https://github.com/tree-sitter/tree-sitter-ocaml",
+      "ref": "v0.26.0",
+      "rev": "e3c9cf368f68bffd2f81188229aefa7b434eda65",
+      "subdir": "grammars/interface",
+      "include_dirs": [
+        "common"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "odin",
+      "symbol": "tree_sitter_odin",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-odin",
+      "ref": "v1.3.0",
+      "rev": "e8adc739b78409a99f8c31313f0bb54cc538cf73",
+      "license": "MIT"
+    },
+    {
+      "name": "perl",
+      "symbol": "tree_sitter_perl",
+      "repo": "https://github.com/tree-sitter-perl/tree-sitter-perl",
+      "ref": "20ba11842e73d4187f606aa832372a3bc125fbab",
+      "rev": "20ba11842e73d4187f606aa832372a3bc125fbab",
+      "license": "MIT"
+    },
+    {
+      "name": "php",
+      "symbol": "tree_sitter_php",
+      "repo": "https://github.com/tree-sitter/tree-sitter-php",
+      "ref": "v0.25.2",
+      "rev": "c1e13490bd656b8869cd47e6f74997ed46750a08",
+      "subdir": "php",
+      "include_dirs": [
+        "common"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "php_only",
+      "symbol": "tree_sitter_php_only",
+      "repo": "https://github.com/tree-sitter/tree-sitter-php",
+      "ref": "v0.25.2",
+      "rev": "c1e13490bd656b8869cd47e6f74997ed46750a08",
+      "subdir": "php_only",
+      "include_dirs": [
+        "common"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "powershell",
+      "symbol": "tree_sitter_powershell",
+      "repo": "https://github.com/airbus-cert/tree-sitter-powershell",
+      "ref": "v0.26.6",
+      "rev": "65ea6919e816a7ac142acec7ee72757f89db8439",
+      "license": "MIT"
+    },
+    {
+      "name": "properties",
+      "symbol": "tree_sitter_properties",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-properties",
+      "ref": "v0.3.0",
+      "rev": "579b62f5ad8d96c2bb331f07d1408c92767531d9",
+      "license": "MIT"
+    },
+    {
+      "name": "proto",
+      "symbol": "tree_sitter_proto",
+      "repo": "https://github.com/coder3101/tree-sitter-proto",
+      "ref": "0.6.1",
+      "rev": "68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c",
+      "license": "MIT"
+    },
+    {
+      "name": "python",
+      "symbol": "tree_sitter_python",
+      "repo": "https://github.com/tree-sitter/tree-sitter-python",
+      "ref": "v0.23.6",
+      "rev": "bffb65a8cfe4e46290331dfef0dbf0ef3679de11",
+      "license": "MIT"
+    },
+    {
+      "name": "query",
+      "symbol": "tree_sitter_query",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-query",
+      "ref": "v0.8.0",
+      "rev": "a225e21d81201be77da58de614e2b7851735677a",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "requirements",
+      "symbol": "tree_sitter_requirements",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-requirements",
+      "ref": "v0.6.1",
+      "rev": "2c3bb291f497258ba417d052faa14a2dfee6d401",
+      "license": "MIT"
+    },
+    {
+      "name": "roc",
+      "symbol": "tree_sitter_roc",
+      "repo": "https://github.com/faldor20/tree-sitter-roc",
+      "ref": "dbff3e8d78c7c2defd727188466fc91d4ee61ca8",
+      "rev": "dbff3e8d78c7c2defd727188466fc91d4ee61ca8",
+      "license": "MIT"
+    },
+    {
+      "name": "ron",
+      "symbol": "tree_sitter_ron",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-ron",
+      "ref": "v0.2.0",
+      "rev": "439aa96dedad83457098cf9592702024adcfa458",
+      "license": "MIT"
+    },
+    {
+      "name": "ruby",
+      "symbol": "tree_sitter_ruby",
+      "repo": "https://github.com/tree-sitter/tree-sitter-ruby",
+      "ref": "v0.23.1",
+      "rev": "71bd32fb7607035768799732addba884a37a6210",
+      "license": "MIT"
+    },
+    {
+      "name": "rust",
+      "symbol": "tree_sitter_rust",
+      "repo": "https://github.com/tree-sitter/tree-sitter-rust",
+      "ref": "v0.24.2",
+      "rev": "77a3747266f4d621d0757825e6b11edcbf991ca5",
+      "license": "MIT"
+    },
+    {
+      "name": "scala",
+      "symbol": "tree_sitter_scala",
+      "repo": "https://github.com/tree-sitter/tree-sitter-scala",
+      "ref": "v0.26.15",
+      "rev": "2fa089df25c34d701f8cf1a3182c1cb6e5db72b3",
+      "license": "MIT"
+    },
+    {
+      "name": "scss",
+      "symbol": "tree_sitter_scss",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-scss",
+      "ref": "v1.0.0",
+      "rev": "eb69c8f55ecc17235f43358c65ec644578554f92",
+      "license": "MIT"
+    },
+    {
+      "name": "sql",
+      "symbol": "tree_sitter_sql",
+      "repo": "https://github.com/DerekStride/tree-sitter-sql",
+      "ref": "df94628d6880d4850573bd8e632959b118c457de",
+      "rev": "df94628d6880d4850573bd8e632959b118c457de",
+      "license": "MIT"
+    },
+    {
+      "name": "ssh_config",
+      "symbol": "tree_sitter_ssh_config",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-ssh-config",
+      "ref": "v0.5.0",
+      "rev": "b7db80ee4c8a29543904f14fb3ae3eb24f047925",
+      "license": "MIT"
+    },
+    {
+      "name": "starlark",
+      "symbol": "tree_sitter_starlark",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-starlark",
+      "ref": "v1.3.0",
+      "rev": "a453dbf3ba433db0e5ec621a38a7e59d72e4dc69",
+      "license": "MIT"
+    },
+    {
+      "name": "svelte",
+      "symbol": "tree_sitter_svelte",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-svelte",
+      "ref": "v1.0.2",
+      "rev": "774a65aea563accc35f5d45fafa4d96ec5761f57",
+      "license": "MIT"
+    },
+    {
+      "name": "swift",
+      "symbol": "tree_sitter_swift",
+      "repo": "https://github.com/alex-pinkus/tree-sitter-swift",
+      "ref": "0.7.4-with-generated-files",
+      "rev": "82bb3a533e0801fd2bbaa11dc49676e10bf41948",
+      "license": "MIT"
+    },
+    {
+      "name": "tcl",
+      "symbol": "tree_sitter_tcl",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-tcl",
+      "ref": "90e87ed495a04fd0bf18db4be12b7033cd7402f6",
+      "rev": "90e87ed495a04fd0bf18db4be12b7033cd7402f6",
+      "license": "MIT"
+    },
+    {
+      "name": "thrift",
+      "symbol": "tree_sitter_thrift",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-thrift",
+      "ref": "v0.5.0",
+      "rev": "82cd6a45626ac2dd4c8c1705170aa58b81212782",
+      "license": "MIT"
+    },
+    {
+      "name": "toml",
+      "symbol": "tree_sitter_toml",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-toml",
+      "ref": "v0.7.0",
+      "rev": "64b56832c2cffe41758f28e05c756a3a98d16f41",
+      "license": "MIT"
+    },
+    {
+      "name": "tsv",
+      "symbol": "tree_sitter_tsv",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-csv",
+      "ref": "v1.2.0",
+      "rev": "cda48a5e890b30619da5bc3ff55be1b1d3d08c8d",
+      "subdir": "tsv",
+      "license": "MIT"
+    },
+    {
+      "name": "tsx",
+      "symbol": "tree_sitter_tsx",
+      "repo": "https://github.com/tree-sitter/tree-sitter-typescript",
+      "ref": "v0.23.2",
+      "rev": "f975a621f4e7f532fe322e13c4f79495e0a7b2e7",
+      "subdir": "tsx",
+      "include_dirs": [
+        "common"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "typescript",
+      "symbol": "tree_sitter_typescript",
+      "repo": "https://github.com/tree-sitter/tree-sitter-typescript",
+      "ref": "v0.23.2",
+      "rev": "f975a621f4e7f532fe322e13c4f79495e0a7b2e7",
+      "subdir": "typescript",
+      "include_dirs": [
+        "common"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "verilog",
+      "symbol": "tree_sitter_verilog",
+      "repo": "https://github.com/tree-sitter/tree-sitter-verilog",
+      "ref": "v1.0.3",
+      "rev": "521b535e41a5acd2c6539a922d4649bbe8275110",
+      "license": "MIT"
+    },
+    {
+      "name": "vim",
+      "symbol": "tree_sitter_vim",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-vim",
+      "ref": "70521bc96d5f09e7ac80effe0d563f45b68cdcfc",
+      "rev": "70521bc96d5f09e7ac80effe0d563f45b68cdcfc",
+      "license": "MIT"
+    },
+    {
+      "name": "vue",
+      "symbol": "tree_sitter_vue",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-vue",
+      "ref": "ce8011a414fdf8091f4e4071752efc376f4afb08",
+      "rev": "ce8011a414fdf8091f4e4071752efc376f4afb08",
+      "license": "MIT"
+    },
+    {
+      "name": "xml",
+      "symbol": "tree_sitter_xml",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-xml",
+      "ref": "v0.7.0",
+      "rev": "4b64dd3a03ec002258d6268d712fd93716d6ab57",
+      "subdir": "xml",
+      "license": "MIT"
+    },
+    {
+      "name": "yaml",
+      "symbol": "tree_sitter_yaml",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-yaml",
+      "ref": "v0.7.0",
+      "rev": "b733d3f5f5005890f324333dd57e1f0badec5c87",
+      "license": "MIT"
+    },
+    {
+      "name": "zig",
+      "symbol": "tree_sitter_zig",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-zig",
+      "ref": "v1.1.2",
+      "rev": "b670c8df85a1568f498aa5c8cae42f51a90473c0",
+      "license": "MIT"
+    }
+  ]
+}
